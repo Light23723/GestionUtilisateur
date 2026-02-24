@@ -1,0 +1,4 @@
+C:\Users\BOTHE BOTHE Karel\source\repos\GestionUtilisateur\obj\Debug\net8.0\GestionUtilisateur.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BOTHE BOTHE Karel\source\repos\GestionUtilisateur\obj\Debug\net8.0\GestionUtilisateur.AssemblyInfoInputs.cache
+C:\Users\BOTHE BOTHE Karel\source\repos\GestionUtilisateur\obj\Debug\net8.0\GestionUtilisateur.AssemblyInfo.cs
+C:\Users\BOTHE BOTHE Karel\source\repos\GestionUtilisateur\obj\Debug\net8.0\GestionUtilisateur.csproj.CoreCompileInputs.cache
